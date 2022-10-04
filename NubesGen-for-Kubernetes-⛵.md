@@ -17,4 +17,8 @@ You can easily do something like `draft nubesgen up` in the middle of your draft
 
 For now, NubesGen is biased towards deploying your app on PaaS compute services (App Service, Spring Cloud, Functions). 
 
+A different version of NubesGen, targeting Kubernetes, could leverage [Azure Service Operator](https://github.com/Azure/azure-service-operator) to offer the same experience, but targeting AKS and Azure: deploy your app and all its dependencies on Azure through Kubernetes.
+
 ## NubesGen targeting private Kubernetes
+
+If going with the previous idea, we can also target private Kubernetes deployments. In this case, we can offer an option where addins (like PostgreSQL DB) are deployed within Kubernetes, and not in Azure. This would offer an interesting scenario for all Kubernetes users, and being more "open" than the current NubesGen (only limited to Azure).
